@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Notícias</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .noticia {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .verdadeira {
+            border-left: 6px solid #2ecc71;
+        }
+
+        .falsa {
+            border-left: 6px solid #e74c3c;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .verdadeira h2 {
+            color: #2ecc71;
+        }
+
+        .falsa h2 {
+            color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Exemplos de Notícias</h1>
+
+    <div class="noticia verdadeira">
+        <h2>🟢 Notícia Verdadeira</h2>
+        <p>
+            A NASA confirmou que o helicóptero Ingenuity realizou dezenas de voos
+            bem-sucedidos em Marte, superando em muito a expectativa inicial da missão.
+        </p>
+    </div>
+
+    <div class="noticia falsa">
+        <h2>🔴 Notícia Falsa (Fictícia)</h2>
+        <p>
+            Cientistas descobriram uma ilha secreta onde os dinossauros sobreviveram
+            até hoje e ela será aberta ao turismo no próximo mês.
+        </p>
+        <p><strong>⚠️ Esta notícia é fictícia e foi criada apenas como exemplo.</strong></p>
+    </div>
+
+</div>
+
+</body>
+</html>
